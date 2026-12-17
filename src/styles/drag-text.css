@@ -113,6 +113,11 @@
   line-height: var(--h5p-theme-spacing-xl);
 }
 
+/* Workaround for Firefox that could otherwise select text when dragging a draggable */
+.h5p-drag-text:has(.h5p-draggable[aria-grabbed="true"]) .h5p-drag-droppable-words {
+  user-select: none;
+}
+
 .h5p-drag-text .h5p-drag-task {
   display: inline-block;
   width: 100%;
